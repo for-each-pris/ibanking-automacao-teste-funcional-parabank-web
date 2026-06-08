@@ -15,8 +15,3 @@ Funcionalidade: Registro de conta e acesso ao parabank
     E exibe a mensagem da nova conta
     Então acessar detalhes da conta
 
-  #Cenário: Criação de nova conta com número da conta
-    #Dado que o usuário esteja na home do Parabank
-    #Quando solicitar a criação de uma nova conta informando o "numeroDaConta"
-    #E a conta for criada com sucesso
-    #Então os detalhes da nova conta devem ser exibidos para o "numeroDaConta"
